@@ -1,0 +1,6 @@
+{
+  "name": "Journey of Data Packets",
+  "description": "Interactive cyberpunk network simulation visualizing data packet transmission, routers, hops, latency, loss, and reassembly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
